@@ -35,8 +35,10 @@ refazer() {
   api=$(TUNEL_HOST=1 deploy/tunel.sh) || { echo "tunel.sh falhou"; return 1; }
   for _ in $(seq 1 30); do tunel_ok "$api" && break; sleep 3; done
   tunel_ok "$api" || { echo "Túnel $api não respondeu"; return 1; }
-  git commit -q -m "Novo endereço do túnel (vigia)" -- vercel.json && git push -q origin main \
-    && echo "Publicado: $api" || echo "Falhou ao enviar o vercel.json"
+  git commit -q -m "Novo endereço do túnel (vigia)" -- vercel.json || true
+  # Sem DNS ou internet o push falha: o commit fica e vai na próxima tentativa.
+  git push -q origin main || { echo "Falhou ao enviar o vercel.json"; return 1; }
+  echo "Publicado: $api"
 }
 
 while true; do
@@ -47,9 +49,12 @@ while true; do
     echo "Site sem resposta ($falhas)"
   fi
   if [ "$falhas" -ge 3 ]; then
-    refazer
-    falhas=0
-    sleep 240 # tempo do Vercel publicar antes de testar de novo
+    if refazer; then
+      falhas=0
+      sleep 240 # tempo do Vercel publicar antes de testar de novo
+    else
+      falhas=2 # tenta de novo no próximo minuto, se o site continuar fora
+    fi
   fi
   sleep 60
 done
