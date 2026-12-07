@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://documented-buys-pink-accessories.trycloudflare.com/api/:path*"
+      "destination": "https://investment-making-careers-gras.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
