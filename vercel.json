@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://room-unless-ecology-row.trycloudflare.com/api/:path*"
+      "destination": "https://tender-updates-ontario-clock.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
