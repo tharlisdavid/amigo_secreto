@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://random-deal-civil-intersection.trycloudflare.com/api/:path*"
+      "destination": "https://residence-enlarge-formats-estate.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
