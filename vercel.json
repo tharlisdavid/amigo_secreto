@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://gives-murray-stages-internet.trycloudflare.com/api/:path*"
+      "destination": "https://gnome-marks-locate-influences.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
