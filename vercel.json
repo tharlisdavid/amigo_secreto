@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://wishing-birds-mailto-declined.trycloudflare.com/api/:path*"
+      "destination": "https://fred-archives-copyright-wheels.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
