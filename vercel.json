@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://fred-archives-copyright-wheels.trycloudflare.com/api/:path*"
+      "destination": "https://lambda-gazette-internal-reviews.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
