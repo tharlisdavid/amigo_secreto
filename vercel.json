@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://cotton-simplified-representation-departmental.trycloudflare.com/api/:path*"
+      "destination": "https://indicator-plasma-whole-paradise.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
