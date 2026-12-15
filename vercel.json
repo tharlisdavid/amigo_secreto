@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://vital-executed-situated-same.trycloudflare.com/api/:path*"
+      "destination": "https://december-thickness-revisions-customise.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
