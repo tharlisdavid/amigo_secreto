@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://lodging-consisting-associates-missile.trycloudflare.com/api/:path*"
+      "destination": "https://most-streaming-identify-sets.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
