@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://berry-honey-derived-ecological.trycloudflare.com/api/:path*"
+      "destination": "https://samples-quantum-pictures-expand.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
