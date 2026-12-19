@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://require-controls-nights-lauren.trycloudflare.com/api/:path*"
+      "destination": "https://genre-forgot-cage-soviet.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
