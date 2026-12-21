@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://challenges-dishes-pushing-innocent.trycloudflare.com/api/:path*"
+      "destination": "https://brass-literally-polyphonic-contrary.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
