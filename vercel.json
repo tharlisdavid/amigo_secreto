@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://departure-intent-seattle-recovered.trycloudflare.com/api/:path*"
+      "destination": "https://objectives-robinson-humor-grades.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
