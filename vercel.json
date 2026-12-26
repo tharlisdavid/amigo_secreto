@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://dennis-johnson-enhancements-continued.trycloudflare.com/api/:path*"
+      "destination": "https://dimensions-full-next-shipments.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
