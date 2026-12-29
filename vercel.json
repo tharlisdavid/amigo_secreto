@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://homework-willow-belkin-eleven.trycloudflare.com/api/:path*"
+      "destination": "https://chemical-newsletters-cool-counts.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
