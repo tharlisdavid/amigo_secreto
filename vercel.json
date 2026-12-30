@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://cherry-snow-mirror-potential.trycloudflare.com/api/:path*"
+      "destination": "https://republic-herald-mold-penguin.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
