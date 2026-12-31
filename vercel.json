@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://sims-maine-covering-sally.trycloudflare.com/api/:path*"
+      "destination": "https://improved-winter-articles-complete.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
