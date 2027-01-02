@@ -42,7 +42,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://pgp-laptops-maintenance-wal.trycloudflare.com/api/:path*"
+      "destination": "https://independence-manufacture-cancer-convenience.trycloudflare.com/api/:path*"
     },
     {
       "source": "/novo",
